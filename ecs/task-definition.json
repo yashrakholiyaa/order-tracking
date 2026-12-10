@@ -1,0 +1,23 @@
+{
+    "family": "order-tracking-task",
+    "networkMode": "awsvpc",
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "256",
+    "memory": "512",
+    "executionRoleArn": "arn:aws:iam::883646668022:role/ecsTaskExecutionRole",
+    "containerDefinitions": [
+        {
+            "name": "order-tracking-container",
+            "image": "IMAGE_PLACEHOLDER",
+            "essential": true,
+            "portMappings": [
+                {
+                    "containerPort": 5000,
+                    "protocol": "tcp"
+                }
+            ]
+        }
+    ]
+}
